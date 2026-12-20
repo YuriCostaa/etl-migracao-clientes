@@ -1,4 +1,8 @@
-# Migração de Dados: Cadastro de Clientes
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img alt="Migração de Dados: Cadastro de Clientes" src="./assets/banner-dark.svg" width="100%">
+</picture>
 
 Pipeline ETL que migra o cadastro de clientes de um sistema legado para um modelo de destino no formato de Business Partner, como acontece em projetos de migração para ERP. O projeto segue as etapas usadas nesse tipo de trabalho: extração, regras de relevância, transformação, validação contra tabelas de check, carga e reconciliação entre origem e destino.
 
